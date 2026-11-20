@@ -11,7 +11,7 @@
             {
                 Console.WriteLine("Breedte (2 tot en met 20)?");
                 breedte = int.Parse(Console.ReadLine());
-            } while (breedte > 20);
+            } while (breedte > 21);
 
             do
             {
